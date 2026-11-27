@@ -1,0 +1,16 @@
+# IDEs
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Ambiente / segredos
+.env
+
+# LangGraph
+.langgraph_api/

@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "agent": "./src/02.py:asimov_agent"
+  },
+  "env": ".env"
+}
